@@ -1,4 +1,4 @@
-# Hey, I'm Odo 👋
+# Hey, I'm Ole 👋
 
 ## Languages
 
