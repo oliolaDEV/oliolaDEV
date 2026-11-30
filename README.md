@@ -1,29 +1,30 @@
-# Ole
+# Hey, I'm Odo 👋
 
-## Programmiersprachen
+## Languages
 
-![TypeScript](https://img.shields.io/badge/TypeScript-245A91?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725300?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![Luau](https://img.shields.io/badge/Luau-265F9F?style=flat-square&logo=luau&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-343476?style=flat-square&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/C%23-663399?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-A23A2B?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-245A91?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725300?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-46617B?style=flat-square) ![Luau](https://img.shields.io/badge/Luau-265F9F?style=flat-square&logo=luau&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-343476?style=flat-square&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/C%23-663399?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-A23A2B?style=flat-square&logo=openjdk&logoColor=white)
 
 ## Tools
 
 ![Git](https://img.shields.io/badge/Git-AF402B?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245A91?style=flat-square&logo=githubactions&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-397238?style=flat-square&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-AA2525?style=flat-square&logo=npm&logoColor=white)
 
-## Commit-Statistik
+## Data & APIs
 
-**1.817 Commits** an **214 Tagen**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-335D81?style=flat-square&logo=postgresql&logoColor=white) ![API Servers](https://img.shields.io/badge/API_Servers-3E536B?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-3E536B?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
-1. Dezember 2025 bis 30. November 2026
+## AI Tools
 
-| Wochentag | Verteilung | Commits |
-| :--- | :--- | ---: |
-| Montag | `██████████░░░░░░` | 224 |
-| Dienstag | `██████████░░░░░░` | 220 |
-| Mittwoch | `████████████████` | 346 |
-| Donnerstag | `███████░░░░░░░░░` | 161 |
-| Freitag | `████████████░░░░` | 254 |
-| Samstag | `█████████████░░░` | 287 |
-| Sonntag | `███████████████░` | 325 |
+![ChatGPT](https://img.shields.io/badge/ChatGPT-18664F?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-31394E?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-9B492C?style=flat-square&logo=claude&logoColor=white)
 
-Gezählt sind eindeutige Commits, die GitHub in öffentlichen und privaten Standard-Branches findet. Die Wochentage beziehen sich auf mitteleuropäische Zeit.
+## Commit Activity
 
-[GitHub-Beitragskalender](https://github.com/oliolaDEV#js-contribution-activity-description)
+**1,817 commits** across **214 active days**
+
+Dec 1, 2025 – Nov 30, 2026 · Central European local time
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/commit-activity-dark.png">
+  <img src="./assets/commit-activity-light.png" width="590" alt="Commits by day and time. Morning, daytime, evening and night, followed by each day's total. Mon: 7, 136, 80, 1, total 224; Tue: 5, 156, 59, 0, total 220; Wed: 10, 220, 116, 0, total 346; Thu: 4, 64, 93, 0, total 161; Fri: 18, 117, 119, 0, total 254; Sat: 20, 165, 102, 0, total 287; Sun: 64, 164, 97, 0, total 325.">
+</picture>
+
+[GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
