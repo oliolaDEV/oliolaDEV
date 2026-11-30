@@ -6,15 +6,11 @@
 
 ## Tools
 
-![Git](https://img.shields.io/badge/Git-AF402B?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245A91?style=flat-square&logo=githubactions&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-397238?style=flat-square&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-AA2525?style=flat-square&logo=npm&logoColor=white)
-
-## Data & APIs
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-335D81?style=flat-square&logo=postgresql&logoColor=white) ![API Servers](https://img.shields.io/badge/API_Servers-3E536B?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-3E536B?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Git](https://img.shields.io/badge/Git-AF402B?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245A91?style=flat-square&logo=githubactions&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-397238?style=flat-square&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-AA2525?style=flat-square&logo=npm&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-335D81?style=flat-square&logo=postgresql&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-3E536B?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
 ## AI Tools
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-18664F?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-31394E?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-9B492C?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-9B492C?style=flat-square&logo=claude&logoColor=white) ![Kimi](https://img.shields.io/badge/Kimi-344A83?style=flat-square) ![Kimi Code CLI](https://img.shields.io/badge/Kimi_Code_CLI-344A83?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-343B4B?style=flat-square&logo=elevenlabs&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-18664F?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-31394E?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-9B492C?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-9B492C?style=flat-square&logo=claude&logoColor=white) ![Kimi](https://img.shields.io/badge/Kimi-344A83?style=flat-square) ![Kimi Code CLI](https://img.shields.io/badge/Kimi_Code_CLI-344A83?style=flat-square)
 
 ## Contribution Activity
 
