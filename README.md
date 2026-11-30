@@ -1,18 +1,29 @@
-# Hi, ich bin Oli 👋
+# Ole
 
-**Entwicklertools · Discord-Bots · Open Source**
+## Programmiersprachen
 
-Ich entwickle Tools, die die Arbeit an Discord-Bots einfacher machen. Besonders interessant finde ich, wie sich Bot-Interaktionen reproduzierbar testen lassen und wie man Mehrsprachigkeit sauber in einen Bot integriert.
+![TypeScript](https://img.shields.io/badge/TypeScript-245A91?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725300?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![Luau](https://img.shields.io/badge/Luau-265F9F?style=flat-square&logo=luau&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-343476?style=flat-square&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/C%23-663399?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-A23A2B?style=flat-square&logo=openjdk&logoColor=white)
 
-<kbd>TypeScript</kbd> <kbd>Python</kbd> <kbd>Node.js</kbd> <kbd>discord.js</kbd> <kbd>discord.py</kbd> <kbd>MCP</kbd>
+## Tools
 
-## Ausgewählte Projekte
+![Git](https://img.shields.io/badge/Git-AF402B?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245A91?style=flat-square&logo=githubactions&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-397238?style=flat-square&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-AA2525?style=flat-square&logo=npm&logoColor=white)
 
-| Projekt | Was du dort findest |
-| --- | --- |
-| **[Discord Bot Testbench](https://github.com/oliolaDEV/discord-bot-testbench)** | Mein Testwerkzeug für Discord-Bots. Slash-Commands, Buttons und Modals lassen sich über die CLI oder MCP ausführen und als wiederholbare Testszenarien speichern. |
-| **[discord-i18n](https://github.com/QuantumBot-Team/discord-i18n)** | Open-Source-Bibliothek, zu der ich beigetragen habe. Sie bringt YAML- und JSON-Übersetzungen, Pluralformen und mehrsprachige Slash-Commands in `discord.py`. |
+## Commit-Statistik
 
-## GitHub-Aktivität
+**1.817 Commits** an **214 Tagen**
 
-[Zum Beitragskalender ↗](https://github.com/oliolaDEV#js-contribution-activity-description) · GitHub zeigt dort die Beiträge der letzten zwölf Monate als Verlauf und Gesamtzahl.
+1. Dezember 2025 bis 30. November 2026
+
+| Wochentag | Verteilung | Commits |
+| :--- | :--- | ---: |
+| Montag | `██████████░░░░░░` | 224 |
+| Dienstag | `██████████░░░░░░` | 220 |
+| Mittwoch | `████████████████` | 346 |
+| Donnerstag | `███████░░░░░░░░░` | 161 |
+| Freitag | `████████████░░░░` | 254 |
+| Samstag | `█████████████░░░` | 287 |
+| Sonntag | `███████████████░` | 325 |
+
+Gezählt sind eindeutige Commits, die GitHub in öffentlichen und privaten Standard-Branches findet. Die Wochentage beziehen sich auf mitteleuropäische Zeit.
+
+[GitHub-Beitragskalender](https://github.com/oliolaDEV#js-contribution-activity-description)
