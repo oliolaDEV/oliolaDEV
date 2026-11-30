@@ -12,10 +12,6 @@
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-335D81?style=flat-square&logo=postgresql&logoColor=white) ![API Servers](https://img.shields.io/badge/API_Servers-3E536B?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-3E536B?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
-## Deployment
-
-Automated deployments to my own **Linux VPS**, with **Cloudflare** for protection.
-
 ## AI Tools
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-18664F?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-31394E?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-9B492C?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-9B492C?style=flat-square&logo=claude&logoColor=white) ![Kimi](https://img.shields.io/badge/Kimi-344A83?style=flat-square) ![Kimi Code CLI](https://img.shields.io/badge/Kimi_Code_CLI-344A83?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-343B4B?style=flat-square&logo=elevenlabs&logoColor=white)
