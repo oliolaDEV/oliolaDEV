@@ -2,7 +2,7 @@
 
 ## Languages
 
-![TypeScript](https://img.shields.io/badge/TypeScript-245A91?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725300?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-46617B?style=flat-square) ![Luau](https://img.shields.io/badge/Luau-265F9F?style=flat-square&logo=luau&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-343476?style=flat-square&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/C%23-663399?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-A23A2B?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-245A91?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-725300?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-46617B?style=flat-square) ![Luau](https://img.shields.io/badge/Luau-265F9F?style=flat-square&logo=luau&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-343476?style=flat-square&logo=lua&logoColor=white) ![Java](https://img.shields.io/badge/Java-A23A2B?style=flat-square&logo=openjdk&logoColor=white)
 
 ## Tools
 
