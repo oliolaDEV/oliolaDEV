@@ -18,22 +18,9 @@
 
 ## Contribution Activity
 
-**2,386 contributions in the last year** · GitHub snapshot as of Nov 30, 2026
-
-| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 322 | 320 | 457 | 200 | 307 | 347 | 433 |
-
-[Live GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
-
-<details>
-<summary>Time of day for indexed commits</summary>
-
-Dec 1, 2025 – Nov 30, 2026 · Central European local time
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/commit-activity-dark.png">
-  <img src="./assets/commit-activity-light.png" width="590" alt="Commits by day and time. Morning, daytime, evening and night, followed by each day's total. Mon: 7, 136, 80, 1, total 224; Tue: 5, 156, 59, 0, total 220; Wed: 10, 220, 116, 0, total 346; Thu: 4, 64, 93, 0, total 161; Fri: 18, 117, 119, 0, total 254; Sat: 20, 165, 102, 0, total 287; Sun: 64, 164, 97, 0, total 325.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-activity-dark.png">
+  <img src="./assets/contribution-activity-light.png" width="590" alt="2,387 GitHub contributions from Nov 30, 2025 through Nov 30, 2026. Totals by weekday: Mon 323, Tue 320, Wed 457, Thu 200, Fri 307, Sat 347, Sun 433.">
 </picture>
 
-</details>
+[Live GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
