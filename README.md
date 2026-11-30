@@ -16,9 +16,18 @@
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-18664F?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-31394E?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-9B492C?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-9B492C?style=flat-square&logo=claude&logoColor=white) ![Kimi](https://img.shields.io/badge/Kimi-344A83?style=flat-square) ![Kimi Code CLI](https://img.shields.io/badge/Kimi_Code_CLI-344A83?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-343B4B?style=flat-square&logo=elevenlabs&logoColor=white)
 
-## Commit Activity
+## Contribution Activity
 
-**1,817 commits** across **214 active days**
+**2,386 contributions in the last year** · GitHub snapshot as of Nov 30, 2026
+
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 322 | 320 | 457 | 200 | 307 | 347 | 433 |
+
+[Live GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
+
+<details>
+<summary>Time of day for indexed commits</summary>
 
 Dec 1, 2025 – Nov 30, 2026 · Central European local time
 
@@ -27,4 +36,4 @@ Dec 1, 2025 – Nov 30, 2026 · Central European local time
   <img src="./assets/commit-activity-light.png" width="590" alt="Commits by day and time. Morning, daytime, evening and night, followed by each day's total. Mon: 7, 136, 80, 1, total 224; Tue: 5, 156, 59, 0, total 220; Wed: 10, 220, 116, 0, total 346; Thu: 4, 64, 93, 0, total 161; Fri: 18, 117, 119, 0, total 254; Sat: 20, 165, 102, 0, total 287; Sun: 64, 164, 97, 0, total 325.">
 </picture>
 
-[GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
+</details>
