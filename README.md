@@ -19,8 +19,10 @@
 ## Contribution Activity
 
 <picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/contribution-activity-stacked-dark.png">
+  <source media="(max-width: 767px)" srcset="./assets/contribution-activity-stacked-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-activity-dark.png">
-  <img src="./assets/contribution-activity-light.png" width="590" alt="2,387 GitHub contributions from Nov 30, 2025 through Nov 30, 2026. Totals by weekday: Mon 323, Tue 320, Wed 457, Thu 200, Fri 307, Sat 347, Sun 433.">
+  <img src="./assets/contribution-activity-light.png" width="720" alt="Left: 2,389 GitHub contributions by weekday and month. Right: 1,817 indexed commits by weekday and time of day (morning 06–12, daytime 12–18, evening 18–24, night 00–06).">
 </picture>
 
 [Live GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
