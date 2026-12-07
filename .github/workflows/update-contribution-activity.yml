@@ -1,0 +1,42 @@
+name: Update contribution activity
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-activity
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --disable-pip-version-check Pillow==12.3.0
+      - name: Refresh contribution graphics
+        env:
+          PROFILE_ACTIVITY_READ_TOKEN: ${{ secrets.PROFILE_ACTIVITY_READ_TOKEN }}
+        run: python scripts/update_contribution_activity.py
+      - name: Commit changed graphics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/activity-overview-desktop-dark.png assets/activity-overview-desktop-light.png assets/activity-overview-mobile-dark.png assets/activity-overview-mobile-light.png
+          if git diff --cached --quiet; then
+            echo "Contribution graphics are already current."
+            exit 0
+          fi
+          git commit -m "Update contribution activity"
+          git push
