@@ -91,17 +91,30 @@ def request_bytes(url: str, headers: dict[str, str] | None = None, attempts: int
             with urllib.request.urlopen(request, timeout=40) as response:
                 return response.read()
         except urllib.error.HTTPError as error:
+            try:
+                payload = json.loads(error.read().decode("utf-8", errors="replace"))
+                message = str(payload.get("message", ""))
+            except json.JSONDecodeError:
+                message = ""
             retry_after = error.headers.get("Retry-After")
-            if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
+            remaining = error.headers.get("X-RateLimit-Remaining")
+            is_rate_limited = error.code == 429 or "rate limit" in message.lower()
+            if is_rate_limited and retry_after and retry_after.isdigit():
+                delay = int(retry_after)
+            elif is_rate_limited and remaining == "0":
                 reset_at = int(error.headers.get("X-RateLimit-Reset", "0"))
                 delay = max(2, reset_at - int(time.time()) + 2)
-            elif error.code in (403, 429, 500, 502, 503, 504):
-                delay = int(retry_after) if retry_after and retry_after.isdigit() else min(5 * (2**attempt), 60)
+            elif is_rate_limited:
+                delay = 60 * (2**attempt)
+            elif error.code in (500, 502, 503, 504):
+                delay = min(5 * (2**attempt), 60)
             else:
-                raise RuntimeError(f"GitHub returned HTTP {error.code} while reading activity data.") from None
+                detail = f": {message}" if message else ""
+                raise RuntimeError(f"GitHub returned HTTP {error.code} while reading activity data{detail}.") from None
             if attempt == attempts - 1:
                 raise RuntimeError(f"GitHub kept rate limiting the activity update (HTTP {error.code}).") from None
-            time.sleep(min(delay, 120))
+            print(f"GitHub rate limit reached; retrying in {delay} seconds.", file=sys.stderr, flush=True)
+            time.sleep(delay)
         except urllib.error.URLError as error:
             if attempt == attempts - 1:
                 raise RuntimeError("Could not reach GitHub to update contribution activity.") from error
@@ -147,7 +160,7 @@ def month_ranges(start: date, end: date) -> list[tuple[date, date]]:
 
 
 def search_request(first: date, last: date, page: int, token: str) -> dict:
-    time.sleep(2.1)
+    time.sleep(4)
     query = f"author:{LOGIN} author-date:{first.isoformat()}..{last.isoformat()}"
     params = urllib.parse.urlencode({"q": query, "per_page": 100, "page": page})
     headers = {
