@@ -109,13 +109,20 @@ def request_bytes(url: str, headers: dict[str, str] | None = None, attempts: int
     raise RuntimeError("Could not complete the GitHub request.")
 
 
-def fetch_calendar(start: date, end: date) -> tuple[dict[date, int], int]:
+def fetch_calendar(end: date) -> tuple[dict[date, int], int, date, date]:
     url = f"https://github.com/users/{LOGIN}/contributions"
-    document = request_bytes(url, {"Accept": "text/html"}).decode("utf-8", errors="replace")
+    document = request_bytes(url, {"Accept": "text/html", "Cache-Control": "no-cache"}).decode("utf-8", errors="replace")
     parser = ContributionParser()
     parser.feed(document)
     days = parser.contribution_days()
-    expected_dates = {start + timedelta(days=offset) for offset in range((end - start).days + 1)}
+    if not days:
+        raise RuntimeError("GitHub returned an incomplete public contribution calendar.")
+    start = min(days)
+    calendar_end = max(days)
+    expected_start = end - timedelta(days=365)
+    if calendar_end != end or not expected_start - timedelta(days=6) <= start <= expected_start:
+        raise RuntimeError("GitHub returned an incomplete public contribution calendar.")
+    expected_dates = {start + timedelta(days=offset) for offset in range((calendar_end - start).days + 1)}
     if set(days) != expected_dates:
         raise RuntimeError("GitHub returned an incomplete public contribution calendar.")
     heading = html.unescape(" ".join(parser.heading_parts))
@@ -125,7 +132,7 @@ def fetch_calendar(start: date, end: date) -> tuple[dict[date, int], int]:
     total = int(total_match.group(1).replace(",", ""))
     if sum(days.values()) != total:
         raise RuntimeError("The public contribution calendar total does not match its daily counts.")
-    return days, total
+    return days, total, start, calendar_end
 
 
 def month_ranges(start: date, end: date) -> list[tuple[date, date]]:
@@ -380,8 +387,7 @@ def main() -> int:
 
     repo = Path(__file__).resolve().parents[1]
     end = datetime.now(timezone.utc).date()
-    start = end - timedelta(days=365)
-    contributions, contribution_total = fetch_calendar(start, end)
+    contributions, contribution_total, start, end = fetch_calendar(end)
     commits = fetch_commit_stats(start, end, token)
     fingerprint = render_images(repo, start, end, contributions, contribution_total, commits)
     update_readme(repo, fingerprint, start, end, contribution_total, commits["commits"])
