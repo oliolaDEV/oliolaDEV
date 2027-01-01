@@ -15,10 +15,10 @@
 ## Contribution Activity
 
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/activity-overview-mobile-dark.png?v=2cb6e1bd7c6e">
-  <source media="(max-width: 767px)" srcset="./assets/activity-overview-mobile-light.png?v=2cb6e1bd7c6e">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-overview-desktop-dark.png?v=2cb6e1bd7c6e">
-  <img src="./assets/activity-overview-desktop-light.png?v=2cb6e1bd7c6e" width="720" alt="Two panels. Left: 2,947 GitHub contributions by weekday and month. Right: 2,370 commits by weekday and time of day in Berlin local time (Morning 06-12, Daytime 12-18, Evening 18-24, Night 00-06).">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/activity-overview-mobile-dark.png?v=a360cb4e922f">
+  <source media="(max-width: 767px)" srcset="./assets/activity-overview-mobile-light.png?v=a360cb4e922f">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-overview-desktop-dark.png?v=a360cb4e922f">
+  <img src="./assets/activity-overview-desktop-light.png?v=a360cb4e922f" width="720" alt="Two panels. Left: 2,971 GitHub contributions by weekday and month. Right: 2,394 commits by weekday and time of day in Berlin local time (Morning 06-12, Daytime 12-18, Evening 18-24, Night 00-06).">
 </picture>
 
 [Live GitHub contribution calendar](https://github.com/oliolaDEV#js-contribution-activity-description)
